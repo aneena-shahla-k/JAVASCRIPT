@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const name = "abc";
+        const message = 'Hello World';
+        const empty = "";
+
+        //JavaScript strings are immutable (cannot be changed directly)
+
+        //Important string methods 
+        //slice(start, end)
+
+        //extract part of a string
+
+        const text = "JavaScript";
+        console.log(text.slice(0,4));
+        console.log(text.slice(4));
+
+        //split(seperator)
+
+        //converts string -> array.
+
+        const sentence = "Hello World React";
+        console.log(sentence.split(" "));
+
+        //checks if the text exist -> returns true / false 
+
+        const msg1 = "I Love JavaScript";
+        console.log(msg1.includes("Love"));
+        console.log(msg1.includes("Python"));
+
+        //to Uppercase
+        console.log("hello".toUpperCase());
+        console.log("HELLO".toLowerCase());
+        
+        //trim() -> Removes spaces from both sides
+        const value = "  React Js   ";
+        console.log(value.trim());
+
+        //replace(old , new)
+        const msg = "I Love JavaScript";
+        console.log(msg.replace("JavaScript", "React"));
+
+        //charAt(index)
+        console.log("React".charAt(0));
+
+        //length
+        console.log("Hello".length);
+    </script>
+</body>
+</html>

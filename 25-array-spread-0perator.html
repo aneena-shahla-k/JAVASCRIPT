@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //spread operator (copying arrays)
+
+        // copy array (immutable copy)
+        const nums = [1, 2, 3];
+        const copy = [...nums];
+        console.log(copy);
+
+        //add elements while copying
+        const newArr = [...nums , 4, 5];
+        console.log(newArr);
+
+        //Merge arrays
+        const a = [1,2];
+        const b = [3,4];
+        const merged = [...a, ...b];
+        console.log(merged);
+    </script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rest</title>
+</head>
+<body>
+    <script>
+
+        // " ...numbers " is called the Rest Operator in JS.    
+        // Collect multiple  arguments
+        // and stores them inside a single array
+        // Always written with 3 dots -> ...
+
+        function sum(...numbers){
+            return numbers.reduce((total, n) => total + n, 0);
+        }
+
+        console.log(sum(1,2,3,4));
+
+    </script>
+</body>
+</html>

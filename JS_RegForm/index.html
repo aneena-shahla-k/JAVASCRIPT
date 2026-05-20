@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>REGISTRATION FORM</h1>
+    <form name="RegForm" onsubmit="return validateForm()">
+        <p>
+            <label for="name">Name:</label>
+            <input type="text" name="Name" id="name" placeholder="Enter your full name">
+            <span id="name-error" class="error-message"></span>
+        </p>
+        <p>
+            <label for="name">Address:</label>
+            <input type="text" name="Address" id="address" placeholder="Enter your Address">
+            <span id="address-error" class="error-message"></span>
+        </p>
+        <p>
+            <label for="name">E-mail:</label>
+            <input type="text" name="Email" id="email" placeholder="Enter your email">
+            <span id="email-error" class="error-message"></span>
+        </p>
+        <p>
+            <label for="name">Password:</label>
+            <input type="password" name="Password" id="password" placeholder="Enter your password">
+            <span id="password-error" class="error-message"></span>
+        </p>
+        <p>
+            <label for="subject">Select your course:</label>
+            <select name="Subject" id="subject">
+                <option value="">Select Course</option>
+                <option value="">B-TECH</option>
+                <option value="">BBA</option>
+                <option value="">BCA</option>
+                <option value="">B.COM</option>
+            </select>
+            <span id="subject-error" class="error-message"></span>
+        </p>
+        <p>
+            <label for="comment">College Name:</label>
+            <textarea name="Comment" id="comment"></textarea>
+        </p>
+        <p>
+            <input type="checkbox" name="Agree" id="agree">
+            <label for="agree">I agree to the above information</label>
+            <span id="agree-error" class="error-message"></span>
+        </p>
+        <p>
+            <input type="submit" name="Submit" value="Send">
+            <input type="reset" name="Reset" value="Reset">
+        </p>
+    </form>
+    <script src="script.js"></script>
+</body>
+</html>

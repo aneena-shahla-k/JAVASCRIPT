@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        // without parameter and return type
+        function sum()
+        {
+            n1=10;
+            n2=20;
+            document.write(n1+n2 + "<br>")
+        }
+        sum();
+
+
+        // with parameter without return type
+        function sum1(n1,n2)
+        {
+            document.write(n1+n2 + "<br>");
+        }
+        sum1(20,30);
+        
+        // without parameter with return type
+        function sum2()
+        {
+            n1=10;
+            n2=30;
+            return n1+n2;
+        }
+        var result= sum2();;
+        document.write(result+"<br>");
+
+
+        //with parameter and return type
+        function sum3(n1,n2){
+            return n1+n2;
+        }
+        var res=sum3(50,50);
+        document.write(res);
+
+
+        //Global scope
+        let x =10; //global
+
+        function show(){
+            console.log(x); //can access global
+        }
+        show();
+
+        //Local scope
+        function test(){
+            let y=20;  //local
+            console.log(y);
+        }
+
+        test();
+        // console.log(y); // error: not accessible outside
+    </script>
+</body>
+</html>

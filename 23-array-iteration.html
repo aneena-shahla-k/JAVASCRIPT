@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Iteration Methods 
+
+        // These methods do not modify original array (except forEach), making them React-friendly.
+
+        // map() -> returns new array
+        const nums1 = [1,2,3];
+        const doubled = nums1.map(n => n*2);
+        console.log(doubled); 
+
+        // filter() -> returns elements that satisfy condition
+        const nums2 = [10, 20, 30, 40];
+        const above20 = nums2.filter(n => n > 20);
+        console.log(above20);
+
+        // reduce() -> reduces array to a single value
+        const nums3 = [1, 2, 3, 4];
+        const sum = nums3.reduce((total, n) => total + n, 0);
+        console.log(sum);
+
+        // find() -> returns first match
+        const nums4 = [10, 20, 30];
+        const found = nums4.find(n => n > 15);
+        console.log(found);
+
+        // some() -> returns true if atleast one items matches
+        const nums5 = [1, 2, 3];
+        console.log(nums5.some(n => n % 2 === 0));
+
+        // every() -> returns true if all items match
+        const nums6 = [2, 4, 6];
+        console.log(nums6.every(n => n%2 === 0));
+
+        // foreach() -> loops but returns nothing
+        const nums7 = [1, 2, 3];
+        nums7.forEach(n => console.log("Value:", n));
+    </script>
+</body>
+</html>
